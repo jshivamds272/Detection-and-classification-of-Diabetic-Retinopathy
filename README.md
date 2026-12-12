@@ -30,7 +30,3 @@ jupyter lab
 ## Important medical disclaimer
 
 This repository is for educational and research use only. Its models are not clinically validated and must not be used to diagnose, screen, or guide treatment. Clinical use requires rigorous validation, appropriate regulatory review, and qualified medical oversight.
-
-## License
-
-Project code is available under the [MIT License](LICENSE). The dataset and any third-party model assets are governed by their own terms.
