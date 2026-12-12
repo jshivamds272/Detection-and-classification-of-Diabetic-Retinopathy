@@ -1,28 +1,36 @@
-## Detection-and-classification-of-Diabetic-Retinopathy
+# Diabetic Retinopathy Detection and Classification
 
-Prediction of Diabetic Condition by images of Retina
+[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)](https://www.python.org/) [![Jupyter](https://img.shields.io/badge/Notebooks-Jupyter-orange?logo=jupyter&logoColor=white)](https://jupyter.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Data Set Link----->   https://www.kaggle.com/competitions/aptos2019-blindness-detection/data 
+An image-classification project that explores diabetic retinopathy grading from retinal fundus photographs. The notebook documents an image preprocessing and feature-learning workflow using transfer-learning models and an autoencoder.
 
-API Of Data Set---->  kaggle competitions download -c aptos2019-blindness-detection
+## Project contents
 
-![Screenshot (29)](https://user-images.githubusercontent.com/81983943/164970195-88809850-0f45-4841-97a5-1b3d43ada130.png)
+| File | Description |
+| --- | --- |
+| [`Detection_and_classification_of_Diabetic_retinopathy_ (1).ipynb`](Detection_and_classification_of_Diabetic_retinopathy_%20(1).ipynb) | End-to-end notebook for image preparation, feature extraction, and classification. |
 
-These are the images of Ratina
+## Dataset
 
-This is our pipeline of this project.
+The project references the [APTOS 2019 Blindness Detection competition dataset](https://www.kaggle.com/competitions/aptos2019-blindness-detection/data). The image dataset is not included in this repository. Follow Kaggle’s current competition rules and dataset terms to obtain and use it. If using the Kaggle API, configure credentials locally and never commit them.
 
-![Screenshot (27)](https://user-images.githubusercontent.com/81983943/164970226-ec44c1dc-8d4a-47b4-98e6-eb978430a2e9.png)
+## Getting started
 
+1. Obtain the dataset from Kaggle and arrange it as expected by the notebook.
+2. Open the notebook in JupyterLab or Jupyter Notebook.
+3. Run the cells in order, installing the Python and deep-learning packages imported by the notebook as needed.
 
-Used These Transfer Learning Models with their features
+```bash
+python -m venv .venv
+# Activate the environment, then install Jupyter and notebook-specific packages.
+python -m pip install jupyter
+jupyter lab
+```
 
-![Screenshot (28)](https://user-images.githubusercontent.com/81983943/164970253-d70db9fb-eb7d-4976-b12d-4fc0170e3b85.png)
+## Important medical disclaimer
 
+This repository is for educational and research use only. Its models are not clinically validated and must not be used to diagnose, screen, or guide treatment. Clinical use requires rigorous validation, appropriate regulatory review, and qualified medical oversight.
 
-Now after getting preprocessed image just integrate these features and applied Autoencoder for feature extraction and reduction
+## License
 
-![Screenshot (30)](https://user-images.githubusercontent.com/81983943/164970347-19d1fff6-88e1-43d8-808b-53dcbd574e54.png)
-
-
-Finally got extracted  features throgh Autoencoder and predict them and found the labels of test data images.
+Project code is available under the [MIT License](LICENSE). The dataset and any third-party model assets are governed by their own terms.
